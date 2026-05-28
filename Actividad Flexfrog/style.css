@@ -1,0 +1,156 @@
+body {
+    margin:0;
+    font-family:Arial, sans-serif;
+    background-image:url('bg_tile.png');
+}
+
+h1 {
+    text-align:center;
+    margin-top:30px;
+    color:white;
+}
+
+.niveles-grid {
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-top:40px;
+}
+
+.nivel {
+    background:rgba(80,80,80,0.5);
+    padding:20px;
+    border-radius:15px;
+}
+
+.contenedor {
+    display:flex;
+    width:300px;
+    height:180px;
+    background:white;
+    margin-top:15px;
+    padding:10px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.img {
+    width:45px;
+    height:45px;
+    margin:4px;
+}
+
+/* NIVELES */
+
+.nivel1{
+    justify-content:flex-end;
+}
+
+.nivel2{
+    justify-content:center;
+}
+
+.nivel3{
+    justify-content:space-around;
+}
+
+.nivel4{
+    justify-content:space-between;
+}
+
+.nivel5{
+    align-items:flex-end;
+}
+
+.nivel6{
+    justify-content:center;
+    align-items:center;
+}
+
+.nivel7{
+    justify-content:space-around;
+    align-items:flex-end;
+}
+
+.nivel8{
+    flex-direction:row-reverse;
+}
+
+.nivel9{
+    flex-direction:column;
+}
+
+.nivel10{
+    flex-direction:row-reverse;
+    justify-content:flex-end;
+}
+
+.nivel11{
+    flex-direction:column;
+    justify-content:flex-end;
+}
+
+.nivel12{
+    flex-direction:column-reverse;
+    justify-content:space-between;
+}
+
+.nivel13{
+    justify-content:center;
+    flex-direction:row-reverse;
+    align-items:flex-end;
+}
+
+.img14{
+    order:1;
+}
+
+.img15{
+    order:-1;
+}
+
+.img16{
+    align-self:flex-end;
+}
+
+.img17{
+    order:1;
+    align-self:flex-end;
+}
+
+.nivel18{
+    flex-wrap:wrap;
+}
+
+.nivel19{
+    flex-wrap:wrap;
+    flex-direction:column-reverse;
+}
+
+.nivel20{
+    flex-flow:wrap column;
+}
+
+.nivel21{
+    flex-wrap:wrap;
+    align-content:flex-start;
+}
+
+.nivel22{
+    flex-wrap:wrap;
+    align-content:flex-end;
+}
+
+.nivel23{
+    flex-wrap:wrap;
+    flex-direction:column-reverse;
+    align-content:center;
+}
+
+.nivel24{
+    flex-flow:column-reverse wrap-reverse;
+    justify-content:center;
+    align-content:space-between;
+}
